@@ -1,0 +1,19 @@
+# Build directory
+build/
+
+# Managed components (downloaded automatically)
+managed_components/
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+
+# Dependencies lock file (regenerated on build)
+dependencies.lock
